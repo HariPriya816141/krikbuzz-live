@@ -2,6 +2,21 @@
 
 A real-time cricket match centre. The repository is being built in the phases described in the project brief.
 
+## Project Links
+
+- **Live Application:** https://client-pi-azure-92.vercel.app/match/demo
+- **Backend API:** https://krikbuzz-live-api-yedm.onrender.com
+- **Health Check:** https://krikbuzz-live-api-yedm.onrender.com/api/health
+- **GitHub Repository:** https://github.com/HariPriya816141/krikbuzz-live
+
+## Quick Demo
+
+1. Open the live application.
+2. Create an account or log in.
+3. Open the demo match to view the live scoreboard and ball-by-ball feed.
+4. Explore predictions, leaderboard, fan chat and Ask Match.
+5. The match simulator generates deliveries automatically, and the live feed updates through WebSockets.
+
 ## Current implementation
 
 Phases 1–7 provide the Express API, MongoDB persistence, JWT authentication, persistent demo match and simulator, WebSocket replay, predictions and leaderboard, moderated fan chat, AI commentary, and grounded Ask the Match answers. Phase 8 adds the React/Vite frontend and connects it to those APIs and WebSocket events.
