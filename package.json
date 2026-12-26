@@ -1,0 +1,14 @@
+{
+  "name": "krikbuzz-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time cricket match centre",
+  "scripts": {
+    "start": "npm --workspace server start",
+    "dev": "npm --workspace server run dev",
+    "test": "npm --workspace server test",
+    "build": "npm --workspace client run build",
+    "client:dev": "npm --workspace client run dev"
+  },
+  "workspaces": ["server", "client"]
+}
