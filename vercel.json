@@ -1,6 +1,6 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "client/dist",
+  "outputDirectory": "dist",
   "rewrites": [
     { "source": "/match/:path*", "destination": "/index.html" },
     { "source": "/login", "destination": "/index.html" },
